@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="512" height="512" role="img" aria-label="Logotipo de CLIPCAT Desktop">
+<defs>
+<linearGradient id="base" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1B1F36"/><stop offset="1" stop-color="#090A12"/></linearGradient>
+<linearGradient id="fur" x1="12" y1="3.5" x2="12" y2="21" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#C4B5FD"/><stop offset="1" stop-color="#7C5CFF"/></linearGradient>
+</defs>
+<rect x="0.6" y="0.6" width="22.8" height="22.8" rx="6.4" fill="url(#base)" stroke="#4B3A9A" stroke-width="0.7"/>
+<path fill="url(#fur)" d="M5 3.8 L9.6 7 Q12 6.3 14.4 7 L19 3.8 C19.9 8 20.6 10.6 20.4 13.2 C20 17.6 16.4 20.6 12 20.6 C7.6 20.6 4 17.6 3.6 13.2 C3.4 10.6 4.1 8 5 3.8Z"/>
+<path fill="#5B3FD6" d="M6.2 6 L8.6 7.6 L6 8.8Z M17.8 6 L15.4 7.6 L18 8.8Z"/>
+<g fill="none" stroke="#0B0D16" stroke-linecap="round">
+<path stroke-width="1.1" d="M9.897 11.719 A1.7 1.7 0 0 0 6.703 11.719"/>
+<path stroke-width="1.1" d="M17.297 11.719 A1.7 1.7 0 0 0 14.103 11.719"/>
+<path stroke-width="0.7" d="M3.9 15.4 L8.2 16 M4.4 17.7 L8.4 17.4 M20.1 15.4 L15.8 16 M19.6 17.7 L15.6 17.4"/>
+</g>
+<path fill="#EDE9FE" d="M12.000 13.600 L12.424 15.176 L14.000 15.600 L12.424 16.024 L12.000 17.600 L11.576 16.024 L10.000 15.600 L11.576 15.176Z"/>
+<rect x="10" y="4.6" width="4" height="2.8" rx="1" fill="#EDE9FE" stroke="#0B0D16" stroke-width="0.6"/>
+<path d="M10.9 6 L13.1 6" stroke="#5B3FD6" stroke-width="0.6" stroke-linecap="round"/>
+</svg>
