@@ -19,4 +19,7 @@ Sube el contenido de esta carpeta a la raíz del repositorio que publica el port
 - Enlace de contacto que abre la redacción de Gmail con el destinatario preparado.
 
 ## Nota sobre PC PILOT
-PC PILOT aparece como proyecto principal y está identificado como proyecto en desarrollo. La ilustración del panel es una representación visual creada con CSS, no una captura de la aplicación.
+PC PILOT aparece como proyecto principal y está identificado como proyecto en desarrollo. Las ilustraciones de PC PILOT, CLIPCAT Desktop y Mi calendario son representaciones visuales creadas con CSS, no capturas de las aplicaciones.
+
+## Proyectos que aparecen
+PC PILOT, CLIPCAT Desktop, Web del CD Batán, Mi calendario, juego de clase y la canción del barrio. Los enlaces apuntan a los repositorios públicos de GitHub. PC PILOT sigue en un repositorio privado mientras está en desarrollo, así que no lleva enlace; cuando se haga público, se puede añadir un botón «Ver código».
